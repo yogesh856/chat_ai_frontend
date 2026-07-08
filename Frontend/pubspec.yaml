@@ -1,0 +1,51 @@
+name: nexus_ai
+description: "Nexus AI - Orchestration Terminal"
+publish_to: 'none'
+version: 4.2.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # HTTP Client
+  dio: ^5.7.0
+
+  # WebSocket (STOMP)
+  stomp_dart_client: ^2.0.0
+
+  # Secure Storage
+  flutter_secure_storage: ^9.2.4
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # File Picker
+  file_picker: ^8.1.7
+
+  # Date Formatting
+  intl: ^0.19.0
+
+  # Animations
+  flutter_animate: ^4.5.2
+
+  # Loading States
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
