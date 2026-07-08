@@ -1,0 +1,2 @@
+C:/Users/Yogesh/Downloads/first_ai_project/first_ai_project/Frontend/build/.cxx/debug/3w184z6u/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Yogesh/Downloads/first_ai_project/first_ai_project/Frontend/build/.cxx/debug/3w184z6u/arm64-v8a/CMakeFiles/rebuild_cache.dir
